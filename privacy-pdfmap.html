@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - PDF MAP GPS</title>
+    <style>
+        body { font-family: sans-serif; max-width: 900px; margin: 40px auto; padding: 0 20px; line-height: 1.8; }
+        h1 { border-bottom: 1px solid #ddd; padding-bottom: 10px; }
+        h2 { margin-top: 30px; }
+        a { color: #1a73e8; }
+        hr { margin: 48px 0; }
+    </style>
+</head>
+<body>
+
+<p><a href="#en">English</a> | <a href="#ja">日本語</a></p>
+
+<section id="en" lang="en">
+<h1>Privacy Policy — PDF MAP GPS</h1>
+<p>This policy applies only to the iOS / Android app "PDF MAP GPS". Last updated: December 14, 2026.</p>
+
+<h2>1. Data stored only on your device</h2>
+<p>Imported maps, recorded tracks, waypoints, members' tracks and settings are stored <strong>only on your device</strong>. There is no account. The developer runs no server and never receives this data. It is <strong>never sold or shared</strong> with anyone, including advertisers.</p>
+
+<h2>2. Location</h2>
+<p>Your location is used to show your position on the map, to record tracks and, only if you turn it on, to share your position with your group. While a track is being recorded or group sharing is on, the app keeps using your location with the screen off (the system shows a location indicator). It stops when you end the recording and turn sharing off.</p>
+
+<h2>3. Group location sharing (optional, off by default)</h2>
+<p>When you turn sharing on, the app sends your position, its accuracy, the time of the fix and the name you entered. Before sending, the data is <strong>encrypted with a key made from the group passphrase</strong>, so only people who know the passphrase can read it.</p>
+<ul>
+<li>The encrypted data passes through an MQTT relay server. The default is the public server broker.emqx.io operated by EMQ Technologies; you can change it in the sharing settings. The relay keeps your latest encrypted message until you turn sharing off, which deletes it. The relay cannot read the contents, but like any internet service it can see your IP address and connection times.</li>
+<li>On Android, the app can additionally send the same kind of encrypted data over Bluetooth to nearby members (off by default).</li>
+</ul>
+
+<h2>4. Directions in Google Maps</h2>
+<p>If you choose to open directions or a place in Google Maps, the selected coordinates are passed to Google Maps. Google's <a href="https://policies.google.com/privacy">privacy policy</a> applies there.</p>
+
+<h2>5. No advertising, analytics or tracking</h2>
+<p>The app shows no ads, uses no analytics or crash-reporting service, and does not track you across apps or websites. There are no in-app purchases.</p>
+
+<h2>6. Deleting your data</h2>
+<p>Turn sharing off to delete your message on the relay. Delete the app to erase all other data. No data remains with the developer.</p>
+
+<h2>7. Children</h2>
+<p>The app is not directed at children under 13 and does not knowingly collect their personal information.</p>
+
+<h2>8. Contact</h2>
+<p>See the contact information on the <a href="support.html">support page</a>.</p>
+</section>
+
+<hr>
+
+<section id="ja" lang="ja">
+<h1>プライバシーポリシー — PDF MAP GPS</h1>
+<p>本ポリシーは iOS / Android アプリ「PDF MAP GPS」にのみ適用されます。最終更新日：2026年12月14日</p>
+
+<h2>1. 端末内にのみ保存する情報</h2>
+<p>取り込んだ地図・記録したトラック・ポイント・仲間のトラック・設定は<strong>端末内にのみ</strong>保存されます。アカウント登録はなく、開発者はサーバーを運用していないため、これらを受け取ることはありません。広告目的を含め、<strong>第三者へ提供・販売することは一切ありません</strong>。</p>
+
+<h2>2. 位置情報</h2>
+<p>位置情報は、地図上に現在地を表示する、トラックを記録する、（ONにした場合のみ）仲間と位置を共有する、のために使います。トラックの記録中と位置共有中は、画面を消しても位置情報を使い続けます（その間はシステムが位置情報の使用中表示を出します）。記録を終了し、共有をOFFにすると止まります。</p>
+
+<h2>3. 仲間との位置共有（任意・初期設定はOFF）</h2>
+<p>共有をONにすると、現在地・測位の誤差・測位時刻・入力した名前を送信します。送信前に<strong>合言葉から作った鍵で暗号化</strong>するため、合言葉を知っている人しか読めません。</p>
+<ul>
+<li>暗号化したデータは MQTT の中継サーバーを経由します。初期設定は EMQ Technologies が運営する公開サーバー broker.emqx.io で、共有の設定で変更できます。中継サーバーには最新の暗号化メッセージが1件残り、共有をOFFにすると削除されます。中継サーバーは内容を読めませんが、一般的なインターネットサービスと同様に、IPアドレスと接続時刻は見ることができます。</li>
+<li>Android 版では、同じ形式の暗号化データを Bluetooth で近くの仲間へ送ることもできます（初期設定はOFF）。</li>
+</ul>
+
+<h2>4. Google マップでの経路案内</h2>
+<p>Google マップで経路や場所を開くことを選んだ場合、選んだ地点の座標を Google マップへ渡します。そこでは Google の<a href="https://policies.google.com/privacy?hl=ja">プライバシーポリシー</a>が適用されます。</p>
+
+<h2>5. 広告・アクセス解析・トラッキング</h2>
+<p>広告は表示せず、アクセス解析・クラッシュレポートのサービスも使用せず、ほかのアプリやウェブサイトをまたいだトラッキングも行いません。アプリ内課金もありません。</p>
+
+<h2>6. データの削除</h2>
+<p>共有をOFFにすると、中継サーバー上のメッセージが削除されます。アプリを削除すると、そのほかのすべてのデータが消去されます。開発者側に残るデータはありません。</p>
+
+<h2>7. 子どものプライバシー</h2>
+<p>本アプリは13歳未満の子どもを対象としておらず、その個人情報を意図的に収集しません。</p>
+
+<h2>8. お問い合わせ</h2>
+<p><a href="support.html">サポートページ</a>記載の連絡先までお問い合わせください。</p>
+</section>
+
+</body>
+</html>
